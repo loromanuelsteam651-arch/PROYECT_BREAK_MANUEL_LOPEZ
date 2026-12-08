@@ -3,18 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PROYECT BREAK de MANUEL LÓPEZ"
+    />
     <title>PROYECT BREAK MANUEL LÓPEZ</title>
+    <script src="./JS/main.js" defer></script>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-    <main class="hero" id="main-hero">
-    <div class="box" id="box1"></div>
-    <div class="box" id="box2"></div>
-    <div class="box" id="box3"></div>
-    <div class="box" id="box4"></div>
-    <div class="box" id="box5"></div>
+    <div class="bg-carrusel" id="bg-carrusel"></div>
+    <header class="header-main" id="header-main">
+        <nav class="menu-navegacion" id="menu-navegacion">
+            <a class="icono" href="index.html">Home</a>
+            <ul class="lista-menu-nav" id="lista-nav">
+                <li><a href="">RELOJ</a></li>
+                <li><a href="">GENERADOR DE CONTRASEÑAS</a></li>
+                <li><a href="">BUSCADOR DE LINKS</a></li>
+                <li><a href="">ESTACIÓN METEOROLÓGICA</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+
+    <main class="hero" id="contenido-principal">
+        
+
+        <section class="contains-main">
+            <div class="reloj-contain" id="reloj"></div>
+            <div class="contraseña-contain" id="contraseña"></div>
+            <div class="links-contain" id="links"></div>
+            <div class="estacion-met-contain" id="estacion"></div>
+        </section>
     
     </main>
 
+    <footer class="footer-main" id="footer-main"></footer>
+    <script type="module" src="./JS/main.js"></script>
     
 </body>
 </html>
