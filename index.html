@@ -14,7 +14,7 @@
     <div class="bg-carrusel" id="bg-carrusel"></div>
     <header class="header-main" id="header-main">
         <nav class="menu-navegacion" id="menu-navegacion">
-            <a class="icono" href="index.html">Home</a>
+            <a class="icono" href="index.html">HOME</a>
             <ul class="lista-menu-nav" id="lista-nav">
                 <li><a href="">RELOJ</a></li>
                 <li><a href="">GENERADOR DE CONTRASEÑAS</a></li>
@@ -28,16 +28,24 @@
     <main class="hero" id="contenido-principal">
         
 
-        <section class="contains-main">
-            <div class="reloj-contain" id="reloj"></div>
-            <div class="contraseña-contain" id="contraseña"></div>
-            <div class="links-contain" id="links"></div>
-            <div class="estacion-met-contain" id="estacion"></div>
+        <section class="contains-sec">
+            <div class="m-contain" id="reloj"></div>
+            <div class="m-contain" id="contraseña">
+                <h2>Generador de contraseñas seguras</h2>
+                <div class="contains-contraseña">
+                <label for="largo">Número de caracteres de la Contraseña</label>
+                <input type="number" id="largo" name="largo" min="12" max="50" value="12">
+                <button type="button" onclick="generarContraseña()">Generar Contraseña</button>
+                </div>
+                <div id="resultadoContraseña" class="resultado-contraseña"></div>
+            </div>
+            <div class="m-contain" id="links"></div>
+            <div class="m-contain" id="estacion"></div>
         </section>
     
     </main>
 
-    <footer class="footer-main" id="footer-main"></footer>
+    <footer class="footer-main" id="footer-main"> <p>Este proyecto me ha costado sangre, sudor y pelo ;(</p></footer>
     <script type="module" src="./JS/main.js"></script>
     
 </body>

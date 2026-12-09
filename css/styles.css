@@ -5,8 +5,9 @@
     --color-sec:#0092CC;
     --color-terc:#D60E0A;
     --color-text:#00183D;
-    --color-bg1:#FFFCE4;
-    --color-bg2:#FFD1D8;
+    --color-barra:#010d1f;
+    --color-bg1:#ffffff;
+    --color-bg2:#ffefef;
     
     --spacing-xs: 8px;
     --spacing-sm: 16px;
@@ -42,8 +43,8 @@ body{
 .header-main{
     display: flex; 
     min-height: var(--header-height);
-    background-color:var(--color-bg2);
-    color: var(--color-text);
+    background-color:var(--color-text);
+    color: var(--color-bg1);
     padding: var(--spacing-md);
 }
 
@@ -64,6 +65,11 @@ body{
 .lista-menu-nav li{
     padding: var(--spacing-xs);
     margin-left: var(--spacing-lg);
+    transition: 0.6s ease;
+}
+.lista-menu-nav li:hover{
+    color: var(--color-sec);
+    
 }
 .hero{
     max-width: 1400px;
@@ -76,12 +82,19 @@ body{
 .icono{
     font-weight: var(--font-black);
     text-decoration: none;
+    transition: 0.1s ease;
+}
+.icono:hover{
+    font-weight: normal;
 }
 .footer-main{
-    background-color: var(--color-bg2);
+    background-color: var(--color-text);
     min-height: var(--header-height);
     padding: var(--spacing-xla);
+    color: var(--color-bg1);
+    padding-top: 20px;
 }
+
 .bg-carrusel {
     position: fixed;
     inset: 0;
@@ -90,7 +103,7 @@ body{
     z-index: -1;
     overflow: hidden;
     pointer-events: none;
-    opacity: 40%;
+    opacity: 20%;
 }
 
 .bg-carusel-img {
@@ -100,3 +113,68 @@ body{
     object-position: center;
     display: block;
 }
+.contains-sec{
+display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; /* Permite que los hijos bajen o suban de fila al cambiar el tamaño */
+  justify-content: center;
+  align-items: stretch; /* O flex-start si prefieres que cada caja mida solo lo que necesita */
+  gap: var(--spacing-md);
+  min-height: 1000px; /* Crece si el contenido supera los 1000px */
+  padding: var(--spacing-md);
+}
+.m-contain {
+    display: flex;
+    flex-direction: column;
+/*     justify-content: space-between; */
+    width: 50rem;
+    min-height: 50%; 
+    padding: var(--spacing-md);
+    margin: var(--spacing-lg);
+    background-color: var(--color-text);
+    color: var(--color-bg1);
+    border: 3px solid var(--color-barra);
+    border-radius: 10px;
+    box-shadow: 0 6px 10px 3px rgba(0, 0, 0, 0.4);
+}
+
+.contains-contraseña {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+   /*  padding: var(--spacing-md); */
+   /*  border: 3px solid var(--color-barra); */
+}
+
+h2 {
+    margin: 0 0 var(--spacing-sm) 0;
+}
+
+button {
+    padding: 10px;
+    margin: var(--spacing-xs);
+    background-color: var(--color-prim);
+    color: var(--color-text);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 40%;
+    transition: 0.6s ease;
+}
+
+input {
+    padding: var(--spacing-xs);
+    margin: var(--spacing-xs);
+    border: none;
+    border-radius: 5px;
+    width: 40%;
+}
+
+button:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 0px 4px 3px rgba(255, 255, 255, 0.2);
+}
+
+
+
