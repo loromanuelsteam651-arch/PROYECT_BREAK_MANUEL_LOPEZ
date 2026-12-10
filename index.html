@@ -6,7 +6,6 @@
     <meta name="description" content="PROYECT BREAK de MANUEL LÓPEZ"
     />
     <title>PROYECT BREAK MANUEL LÓPEZ</title>
-    <script src="./JS/main.js" defer></script>
     <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="./css/styles.css">
 </head>
@@ -34,12 +33,20 @@
                 <h2>Generador de contraseñas seguras</h2>
                 <div class="contains-contraseña">
                 <label for="largo">Número de caracteres de la Contraseña</label>
-                <input type="number" id="largo" name="largo" min="12" max="50" value="12">
+                <input type="number" id="largo" name="largo" min="11" max="50" value="12">
                 <button type="button" onclick="generarContraseña()">Generar Contraseña</button>
                 </div>
                 <div id="resultadoContraseña" class="resultado-contraseña"></div>
             </div>
-            <div class="m-contain" id="links"></div>
+           
+            <div class="m-contain" id="links">
+                <label for="links">Añade tu enlace de interés</label>
+                 <input type="text" class="links" id="linksNombre" name="texto-link" placeholder="Nombre del destino...">
+                 <input type="text" class="links" id="linksEnlace" name="contenido-link"  placeholder="Nombre del enlace...">
+                 <button  id="btn-link" type="button" >Añadir enlace</button>
+                 <div class="cards-links" id="destinoLinks"></div>
+            </div>
+
             <div class="m-contain" id="estacion"></div>
         </section>
     
