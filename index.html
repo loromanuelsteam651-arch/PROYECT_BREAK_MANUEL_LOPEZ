@@ -27,9 +27,14 @@
     <main class="hero" id="contenido-principal">
         
 
-        <section class="contains-sec">
-            <div class="m-contain" id="reloj"></div>
-            <div class="m-contain" id="contraseña">
+        <section class="contains-sec">          <!-- RELOJ -->
+            <div class="m-contain" id="reloj">
+                <h2 class="hora-h2" id="relojH2"></h2>
+                <h3 class="hora-h3" id="relojH3"></h3>
+                <span class="comentario-reloj" id="relojSpan"></span>
+            </div>
+
+            <div class="m-contain" id="contraseña">        <!-- GENERAR CONTRASEÑAS -->
                 <h2>Generador de contraseñas seguras</h2>
                 <div class="contains-contraseña">
                 <label for="largo">Número de caracteres de la Contraseña</label>
@@ -39,7 +44,7 @@
                 <div id="resultadoContraseña" class="resultado-contraseña"></div>
             </div>
            
-            <div class="m-contain" id="links">
+            <div class="m-contain" id="links">                               <!-- GENERAR Y GUARDAR LINKS -->
                 <label for="links">Añade tu enlace de interés</label>
                  <input type="text" class="links" id="linksNombre" name="texto-link" placeholder="Nombre del destino...">
                  <input type="text" class="links" id="linksEnlace" name="contenido-link"  placeholder="Nombre del enlace...">
@@ -47,7 +52,7 @@
                  <div class="cards-links" id="destinoLinks"></div>
             </div>
 
-            <div class="m-contain" id="estacion"></div>
+            <div class="m-contain" id="estacion"></div>                <!-- ESTACIÓN METEROROLÓGICA -->
         </section>
     
     </main>
