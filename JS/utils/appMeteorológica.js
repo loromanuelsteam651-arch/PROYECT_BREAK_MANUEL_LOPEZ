@@ -68,8 +68,8 @@ function pintarDatosCurrentLocation(data) {
 
    const templatecurrent = `
                     <div class="ubicacion-fila">
-                       <h2>${data.location.country}</h2>
-                       <h3>${data.location.region}</h3>
+                       <h2>${data.location.country}  |</h2>
+                       <h3>${data.location.region} |</h3>
                        <p>${data.location.name}</p>
                      </div>
                      <p class="estado-clima">${data.current.condition.text}</p>
@@ -88,7 +88,7 @@ function pintarDatosCurrentLocation(data) {
                            </ul>
                         </div>
                     </div>
-   `
+                           `
 tiempoactual.innerHTML = templatecurrent
 
 }

@@ -24,6 +24,9 @@ function sumarCero(numero) {
 }
 
 export function actualizarReloj(){
+
+  if (!horaReloj || !fechaReloj || !comentarioReloj) return
+
 const horaActual = new Date()
 
 let horas= sumarCero(horaActual.getHours())

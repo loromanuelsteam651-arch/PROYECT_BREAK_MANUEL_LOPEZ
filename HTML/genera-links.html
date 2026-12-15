@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PROYECT BREAK de MANUEL LÓPEZ_pag_Generador de links"/>
+    <title>Reloj</title>
+     <link rel="stylesheet" href="../css/reset.css">
+     <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    
+    <div class="bg-carrusel" id="bg-carrusel"></div>
+    <header class="header-main" id="header-main">
+        <nav class="menu-navegacion" id="menu-navegacion">
+            <a class="icono" href="../index.html">HOME</a>
+            <ul class="lista-menu-nav" id="lista-nav">
+                <li><a href="./reloj.html">RELOJ</a></li>
+                <li><a href="./genera-contraseñas.html">GENERADOR DE CONTRASEÑAS</a></li>
+                <li><a href="./estación-meteorologica.html">ESTACIÓN METEOROLÓGICA</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hero" id="contenido-principal">
+        
+            <div class="m-contain" id="links">  
+                 <h2>Elige un link</h2>                             <!-- GENERAR Y GUARDAR LINKS -->
+                <label for="links">Añade tu enlace de interés</label>
+                 <input type="text" class="links" id="linksNombre" name="texto-link" placeholder="Nombre del destino...">
+                 <input type="text" class="links" id="linksEnlace" name="contenido-link"  placeholder="Nombre del enlace...">
+                 <button  id="btn-link" type="button" >Añadir enlace</button>
+                 <div class="cards-links" id="destinoLinks"></div>
+            </div>
+
+
+    </main>       
+    <script type="module" src="../JS/main.js"></script>
+</body>
+</html>

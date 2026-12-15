@@ -7,7 +7,7 @@ const cardsLink = document.getElementById("destinoLinks");
  
 export function iniciarLink(){
 let linkSaves = JSON.parse(localStorage.getItem("enlace")) || []
-
+if (!btnAñadirLink || !contenNombreLink || !contenEnlaceLink) return
 
 
 btnAñadirLink.addEventListener("click", ()=> {                          /* cuando pulse el boton, quiero que: */
@@ -19,6 +19,7 @@ if (!nombreLink || !urlLink) {                                          /* Si vi
     console.log("debes rellenar los dos campos")
     return
 }
+
 
 const idLink = Date.now()                                               /* creo idLink que me guarda dentro el milisegundo en el que se a creado */
 const nuevoEnlace = {id: idLink, nombre: nombreLink, url: urlLink}      /* defino como quiero que sea mi objeto y sus valores */
@@ -33,6 +34,7 @@ contenNombreLink.value = ""
 })
 
 function renderizarlinks(){
+  if (!cardsLink) return
 cardsLink.innerHTML = ""                                                  /* vacio la card, por si acaso */
 
 linkSaves.forEach((enlace) => {                                              /* recorro la lista */
