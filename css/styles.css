@@ -245,6 +245,134 @@ button:hover {
     }
 }
 
+/* Estación meteorológica */
+
+#estacion {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-radius: 16px;
+  color: #ffffff;
+}
+
+#currentWeather {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+#currentWeather h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+
+#currentWeather h3 {
+  font-size: 1.05rem;
+  font-weight: 500;
+  opacity: 0.9;
+  margin-bottom: 0.25rem;
+}
+
+#currentWeather > p {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  margin-bottom: 0.2rem;
+}
+
+.current-grande {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.current-grande .emoji {
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.current-grande > div p {
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.current-grande ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+#forecastWeather {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 0.75rem 0.25rem;
+  list-style: none;
+  margin: 0;
+}
+
+.hora-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  min-width: 72px;
+  padding: 0.6rem 0.4rem;
+  border-radius: 10px;
+  flex: 0 0 auto;
+}
+
+.hora-item span:nth-child(1) {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.hora-item span:nth-child(2) {
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.hora-item span:nth-child(3) {
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.ubicacion-fila {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.25rem;
+}
+
+.ubicacion-fila h2 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.ubicacion-fila h3 {
+  font-size: 1.3rem;
+  font-weight: 500;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.ubicacion-fila p {
+  font-size: 1.1rem;
+  opacity: 0.85;
+  margin: 0;
+}
+
+.estado-clima {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  margin: 0;
+}
 /* Pie de página */
 .footer-main {
     background-color: var(--color-text);

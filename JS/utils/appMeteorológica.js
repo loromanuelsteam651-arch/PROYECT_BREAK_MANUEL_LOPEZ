@@ -67,10 +67,12 @@ function pintarDatosCurrentLocation(data) {
 
 
    const templatecurrent = `
-                    <h2>${data.location.country}</h2>
-                     <h3>${data.location.region}</h3>
-                      <p>${data.location.name}</p>  
-                    <p>${data.current.condition.text}</p>  
+                    <div class="ubicacion-fila">
+                       <h2>${data.location.country}</h2>
+                       <h3>${data.location.region}</h3>
+                       <p>${data.location.name}</p>
+                     </div>
+                     <p class="estado-clima">${data.current.condition.text}</p>
                    
                     
                     <div class="current-data">
